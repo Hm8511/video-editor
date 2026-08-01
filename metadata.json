@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Studio",
+  "description": "Advanced AI Video Editor with auto-captions, voice pitch shifting, background removal & replacement, color grading, trim, background music overlay, and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
